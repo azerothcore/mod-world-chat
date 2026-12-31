@@ -10,6 +10,8 @@
 
 #include "WorldChat.h"
 #include "Config.h"
+#include "Log.h"
+#include "Player.h"
 #include "StringFormat.h"
 #include "WorldSessionMgr.h"
 
